@@ -1,0 +1,13 @@
+运行顺序（最重要）
+
+1）先启动 Neo4j，并在浏览器打开 http://localhost:7474
+2）把 import 文件夹中的 CSV 复制到 Neo4j 安装目录的 import 文件夹
+3）依次执行：
+   - 01_清空数据库.cypher
+   - 02_创建约束.cypher
+   - 03_导入全部数据.cypher
+   - 04_问答与演示查询.cypher
+4）答辩时执行：
+   - 05_答辩演示顺序.cypher
+
+不会写 Cypher 没关系，直接复制脚本即可。

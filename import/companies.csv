@@ -1,0 +1,8 @@
+﻿c_id,name,country,category
+C1,OpenAI,USA,AI研究与产品
+C2,Anthropic,USA,AI研究与产品
+C3,Google DeepMind,UK/USA,AI研究与产品
+C4,Meta,USA,开源模型
+C5,Alibaba Cloud,China,云服务与模型
+C6,Stability AI,UK,开源生成式AI
+C7,Midjourney,USA,图像生成平台

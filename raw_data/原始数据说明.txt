@@ -1,0 +1,21 @@
+原始资料整理说明（示例）
+本项目不是联网自动抓取，而是为了完成课程考核，采用“人工整理 + 结构化建模”的方式，将 AIGC 领域中的代表性公司、模型、工具、能力、应用场景与代表论文整理成表格，再导入 Neo4j。
+
+原始知识片段示例：
+1. OpenAI 开发了 GPT-4o，GPT-4o 具备文本生成、多模态理解、推理规划、代码生成、长上下文处理和工具调用等能力。
+2. Anthropic 开发了 Claude 3.5 Sonnet，适合智能客服、智能教育和开发辅助。
+3. Google DeepMind 开发了 Gemini 1.5 Pro，强调多模态和长上下文处理。
+4. Meta 发布了 Llama 3.1 70B，Alibaba Cloud 发布了 Qwen2.5-72B，这些开源模型适合本地部署和二次开发。
+5. Stability AI 开发了 Stable Diffusion XL 和 Stable Video Diffusion，分别应用于图像设计和视频生成。
+6. Midjourney V6 主要面向图像设计与视觉创作。
+7. LangChain、Transformers、Diffusers、ComfyUI、vLLM、Ollama 是 AIGC 应用开发或部署中常见工具。
+8. 代表性论文包括 Transformer、CLIP、LoRA、RAG、Latent Diffusion、Self-Instruct 等。
+
+结构化目标：
+- Company：公司/机构
+- Model：模型
+- Tool：工具/框架
+- Capability：能力
+- Application：应用场景
+- Paper：代表论文
+- Relation：实体间关系（DEVELOPS、HAS_CAPABILITY、USED_IN、SUPPORTS、INFLUENCES、NEEDS）

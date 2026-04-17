@@ -1,0 +1,7 @@
+﻿p_id,title,year,venue,topic
+P1,Attention Is All You Need,2017,NeurIPS,Transformer
+P2,Learning Transferable Visual Models From Natural Language Supervision,2021,ICML,CLIP
+P3,LoRA: Low-Rank Adaptation of Large Language Models,2021,arXiv,高效微调
+P4,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,2020,NeurIPS,RAG
+P5,High-Resolution Image Synthesis with Latent Diffusion Models,2022,CVPR,扩散模型
+P6,Self-Instruct: Aligning Language Models with Self-Generated Instructions,2022,ACL Findings,指令对齐

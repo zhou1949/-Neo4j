@@ -1,0 +1,9 @@
+﻿m_id,name,release_year,modality,open_source,size_level,alias
+M1,GPT-4o,2024,多模态,否,大型,gpt4o
+M2,Claude 3.5 Sonnet,2024,多模态,否,大型,claude35
+M3,Gemini 1.5 Pro,2024,多模态,否,大型,gemini15pro
+M4,Llama 3.1 70B,2024,文本/多语言,是,大型,llama31
+M5,Qwen2.5-72B,2024,文本/多语言,是,大型,qwen25
+M6,Stable Diffusion XL,2023,图像,是,中大型,sdxl
+M7,Midjourney V6,2024,图像,否,平台型,mjv6
+M8,Stable Video Diffusion,2023,视频,是,中大型,svd

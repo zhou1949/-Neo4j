@@ -1,0 +1,7 @@
+﻿t_id,name,tool_type,remark
+T1,LangChain,应用框架,适合构建问答、Agent和工作流
+T2,Transformers,模型框架,适合加载开源模型
+T3,Diffusers,生成框架,适合扩散模型推理与开发
+T4,ComfyUI,可视化工作流,适合图像/视频生成工作流
+T5,vLLM,推理加速,适合大模型高吞吐部署
+T6,Ollama,本地部署,适合新手本地体验开源模型
